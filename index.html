@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>運命の書 | Oracle of Forest</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="stars" aria-hidden="true"></div>
+  <header>
+    <a href="#" class="brand">✧ ORACLE OF FOREST</a>
+    <nav>
+      <button id="sound">♫ BGM OFF</button>
+      <button id="historyBtn">鑑定履歴</button>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="ornament top-ornament" aria-hidden="true">❧ ─── ✦ ─── ❧</div>
+      <p class="english hero-en">Oracle of Forest</p>
+      <p class="hero-copy">森の奥深く、静かに眠る古い書物。<br>あなたの問いに、カードがひとつの道を照らす。</p>
+      <button class="gold enter-btn" id="enterOracle">運命の扉を開く　✧</button>
+      <div class="hero-foot">✦　 TAP THE KEY TO BEGIN　 ✦</div>
+    </section>
+
+    <section id="oracle" class="panel hidden-panel" hidden>
+      <div class="section-emblem" aria-hidden="true">☾</div>
+      <p class="eyebrow">01 — YOUR QUESTION</p>
+      <h2>森に問いかける</h2>
+      <p class="muted">今、心にあるテーマを選んでください。</p>
+      <div id="topics" class="choices"></div>
+      <label for="question">あなたの問い（任意・保存されません）</label>
+      <textarea id="question" maxlength="200" placeholder="心の中にある問いを、そっと言葉に…"></textarea>
+
+      <p class="eyebrow">02 — CHOOSE YOUR SPREAD</p>
+      <div id="spreads" class="choices"></div>
+      <button class="gold" id="shuffle">カードをシャッフルする</button>
+
+      <div id="reading" hidden>
+        <p class="eyebrow">03 — TRUST YOUR INTUITION</p>
+        <h2 id="instruction">カードを選ぶ</h2>
+        <div id="shuffleStage" aria-hidden="true" hidden></div>
+        <div id="deck"></div>
+        <div id="results" aria-live="polite"></div>
+        <button id="again" hidden>もう一度占う</button>
+      </div>
+    </section>
+
+    <section class="panel" id="history" hidden>
+      <div class="heading">
+        <h2>鑑定の記録</h2>
+        <button id="clear">履歴を削除</button>
+      </div>
+      <div id="records"></div>
+    </section>
+
+    <footer>
+      ORACLE OF FOREST · 運命の書<br>
+      <small>占いは自己理解のための娯楽です。未来や結果を保証するものではありません。医療・法律・投資などの判断には使用しないでください。</small>
+    </footer>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
